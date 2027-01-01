@@ -32,10 +32,10 @@ public class EditDistance {
             return minDistanceBruteHelper(s1, s2, m - 1, n - 1);
         }
         return 1 + Math.min(
-            minDistanceBruteHelper(s1, s2, m, n - 1),      // Insert
+            minDistanceBruteHelper(s1, s2, m, n - 1),
             Math.min(
-                minDistanceBruteHelper(s1, s2, m - 1, n),      // Delete
-                minDistanceBruteHelper(s1, s2, m - 1, n - 1)   // Replace
+                minDistanceBruteHelper(s1, s2, m - 1, n),
+                minDistanceBruteHelper(s1, s2, m - 1, n - 1)
             )
         );
     }
