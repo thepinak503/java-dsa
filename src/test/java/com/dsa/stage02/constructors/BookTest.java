@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class BookTest {
+public class BookTest {
     @Test
     void singleArgumentConstructorUsesDefaults() {
         Book book = new Book("Clean Code");

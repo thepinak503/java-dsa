@@ -6,7 +6,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class ArrayBasicsTest {
+public class ArrayBasicsTest {
 
     private final ArrayBasics basics = new ArrayBasics();
 

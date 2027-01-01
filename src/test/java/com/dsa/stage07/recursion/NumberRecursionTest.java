@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class NumberRecursionTest {
+public class NumberRecursionTest {
     @Test
     void factorialHandlesKnownValues() {
         assertEquals(1, NumberRecursion.factorial(0));

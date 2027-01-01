@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class XorTrieTest {
+public class XorTrieTest {
     @Test
     void maxXorWith() {
         XorTrie trie = new XorTrie();

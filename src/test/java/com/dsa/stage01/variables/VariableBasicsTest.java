@@ -8,7 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class VariableBasicsTest {
+public class VariableBasicsTest {
     @Test
     void swapReturnsValuesInReversedOrder() {
         assertArrayEquals(new int[]{7, 3}, VariableBasics.swap(3, 7));

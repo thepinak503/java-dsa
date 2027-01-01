@@ -8,7 +8,7 @@ import java.util.ConcurrentModificationException;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class FailFastDemoTest {
+public class FailFastDemoTest {
 
     @Test
     void removeDuringIterationThrowsWhenEarlierElementIsRemoved() {

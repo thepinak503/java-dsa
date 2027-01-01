@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class RecursiveSearchTest {
+public class RecursiveSearchTest {
     @Test
     void binarySearchRecursiveFindsElements() {
         int[] arr = {1, 3, 5, 7, 9};

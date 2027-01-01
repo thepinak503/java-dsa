@@ -7,7 +7,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class RecursionBasicsTest {
+public class RecursionBasicsTest {
     @Test
     void countDownReturnsCorrectSequence() {
         assertEquals(Collections.emptyList(), RecursionBasics.countDown(0));

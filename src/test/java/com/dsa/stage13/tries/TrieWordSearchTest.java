@@ -7,7 +7,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class TrieWordSearchTest {
+public class TrieWordSearchTest {
     @Test
     void findWordsInBoard() {
         TrieWordSearch search = new TrieWordSearch();

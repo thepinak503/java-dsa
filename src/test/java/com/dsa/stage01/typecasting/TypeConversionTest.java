@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class TypeConversionTest {
+public class TypeConversionTest {
     @Test
     void wideningConversionsPreserveValue() {
         assertEquals(5.0, TypeConversion.widenIntToDouble(5), 0.0);

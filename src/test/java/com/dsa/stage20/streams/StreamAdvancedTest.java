@@ -9,7 +9,7 @@ import java.util.Optional;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class StreamAdvancedTest {
+public class StreamAdvancedTest {
 
     @Test
     void flattenCombinesNestedListsInOrder() {

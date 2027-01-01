@@ -8,7 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class BitwiseOpsTest {
+public class BitwiseOpsTest {
     @Test
     void basicBitwiseOperatorsCombineBits() {
         assertEquals(8, BitwiseOps.and(12, 10));

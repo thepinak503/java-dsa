@@ -8,7 +8,7 @@ import java.util.Random;
 import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class InsertionSortTest {
+public class InsertionSortTest {
 
     @Test
     void sortsEmptyArray() {

@@ -6,7 +6,7 @@ import java.util.Random;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class PrefixSumsTest {
+public class PrefixSumsTest {
 
     private final PrefixSums prefixSums = new PrefixSums();
     private final SubarrayUtils subarrays = new SubarrayUtils();

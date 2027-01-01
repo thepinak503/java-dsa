@@ -10,7 +10,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class ObjectSortingTest {
+public class ObjectSortingTest {
 
     private final Employee alice = new Employee("Alice", 90000);
     private final Employee bob = new Employee("Bob", 120000);

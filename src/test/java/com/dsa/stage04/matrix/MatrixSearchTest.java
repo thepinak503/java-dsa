@@ -9,7 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class MatrixSearchTest {
+public class MatrixSearchTest {
 
     private static final int[][] SORTED = {
             {1, 4, 7, 11},

@@ -6,7 +6,7 @@ import java.util.Random;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class CoinChangeTest {
+public class CoinChangeTest {
     @Test
     void minCoinsHandlesKnownValues() {
         assertEquals(3, CoinChange.minCoins(new int[]{1, 2, 5}, 11));

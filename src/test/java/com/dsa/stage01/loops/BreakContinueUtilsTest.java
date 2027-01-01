@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class BreakContinueUtilsTest {
+public class BreakContinueUtilsTest {
     @Test
     void firstDivisorGreaterThanFindsSmallestMatchingDivisor() {
         assertEquals(2, BreakContinueUtils.firstDivisorGreaterThan(28, 1));

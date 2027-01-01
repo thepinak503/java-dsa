@@ -6,7 +6,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class CallStackTracerTest {
+public class CallStackTracerTest {
     @Test
     void traceShowsCallStack() {
         List<String> trace = CallStackTracer.factorialTrace(3);

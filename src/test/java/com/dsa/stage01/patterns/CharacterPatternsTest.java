@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class CharacterPatternsTest {
+public class CharacterPatternsTest {
     @Test
     void alphabetTriangleStartsEachRowAtA() {
         assertEquals("A", CharacterPatterns.alphabetTriangle(1));

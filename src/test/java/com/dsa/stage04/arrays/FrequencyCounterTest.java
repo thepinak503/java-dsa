@@ -6,7 +6,7 @@ import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class FrequencyCounterTest {
+public class FrequencyCounterTest {
 
     private final FrequencyCounter counter = new FrequencyCounter();
 

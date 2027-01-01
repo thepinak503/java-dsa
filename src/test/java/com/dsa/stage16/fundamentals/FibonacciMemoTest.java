@@ -6,7 +6,7 @@ import java.util.Random;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class FibonacciMemoTest {
+public class FibonacciMemoTest {
     @Test
     void fibMatchesIterative() {
         for (int i = 0; i <= 20; i++) {

@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class FibonacciRecursionTest {
+public class FibonacciRecursionTest {
     @Test
     void naiveRecursiveFibonacciHandlesSmallValues() {
         assertEquals(0, FibonacciRecursion.fibNaive(0));

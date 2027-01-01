@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class DivideAndConquerTest {
+public class DivideAndConquerTest {
     @Test
     void maxOfArrayFindsMaximum() {
         assertEquals(5, DivideAndConquer.maxOfArray(new int[]{5}));

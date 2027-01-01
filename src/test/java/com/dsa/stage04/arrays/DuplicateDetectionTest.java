@@ -6,7 +6,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class DuplicateDetectionTest {
+public class DuplicateDetectionTest {
 
     private final DuplicateDetection detection = new DuplicateDetection();
 

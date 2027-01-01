@@ -8,7 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class MatrixTraversalTest {
+public class MatrixTraversalTest {
 
     private static final int[][] GRID = {
             {1, 2, 3},

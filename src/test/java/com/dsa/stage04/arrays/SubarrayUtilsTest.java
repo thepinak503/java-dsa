@@ -6,7 +6,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class SubarrayUtilsTest {
+public class SubarrayUtilsTest {
 
     private final SubarrayUtils utils = new SubarrayUtils();
 

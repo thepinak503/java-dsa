@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class RectangleTest {
+public class RectangleTest {
     @Test
     void newRectangleStartsAtZeroDimensions() {
         Rectangle rectangle = new Rectangle();

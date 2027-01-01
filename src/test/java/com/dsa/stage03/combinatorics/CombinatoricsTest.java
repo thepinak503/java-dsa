@@ -6,7 +6,7 @@ import java.math.BigInteger;
 import java.util.Random;
 import org.junit.jupiter.api.Test;
 
-class CombinatoricsTest {
+public class CombinatoricsTest {
 
     @Test
     void factorialHandlesKnownValues() {

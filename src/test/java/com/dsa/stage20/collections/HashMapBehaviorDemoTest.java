@@ -8,7 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class HashMapBehaviorDemoTest {
+public class HashMapBehaviorDemoTest {
 
     @Test
     void immutableKeyDeduplicatesEqualKeys() {

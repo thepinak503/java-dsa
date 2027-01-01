@@ -8,7 +8,7 @@ import java.util.function.IntUnaryOperator;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class TernarySearchTest {
+public class TernarySearchTest {
 
     @Test
     void peakIndexFindsInteriorPeak() {

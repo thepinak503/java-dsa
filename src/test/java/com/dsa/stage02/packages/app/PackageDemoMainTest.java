@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class PackageDemoMainTest {
+public class PackageDemoMainTest {
     @Test
     void describeUsesCircleFromGeometryPackage() {
         String description = PackageDemoMain.describe(3.0);

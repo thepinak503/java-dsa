@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class BankAccountTest {
+public class BankAccountTest {
     @Test
     void constructorStoresAccountNumberAndBalance() {
         BankAccount account = new BankAccount("ACC-1", 100.0);

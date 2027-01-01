@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class MethodBasicsTest {
+public class MethodBasicsTest {
     @Test
     void areaOverloadsResolveByArgumentCountAndType() {
         assertEquals(16.0, MethodBasics.area(4), 0.0);

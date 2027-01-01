@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class DataTypeSizesTest {
+public class DataTypeSizesTest {
     @Test
     void primitiveConstantsHaveExpectedRanges() {
         assertEquals(8, DataTypeSizes.BYTE_BITS);

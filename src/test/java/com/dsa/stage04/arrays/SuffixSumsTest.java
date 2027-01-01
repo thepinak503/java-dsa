@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class SuffixSumsTest {
+public class SuffixSumsTest {
 
     private final SuffixSums suffixSums = new SuffixSums();
 

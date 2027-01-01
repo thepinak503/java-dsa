@@ -6,7 +6,7 @@ import java.util.Random;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class HouseRobberTest {
+public class HouseRobberTest {
     @Test
     void robHandlesBaseCases() {
         assertEquals(0, HouseRobber.rob(new int[]{}));

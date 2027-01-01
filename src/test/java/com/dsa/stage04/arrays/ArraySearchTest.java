@@ -6,7 +6,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class ArraySearchTest {
+public class ArraySearchTest {
 
     private final ArraySearch search = new ArraySearch();
 

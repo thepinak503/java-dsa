@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class SimpleCalculatorTest {
+public class SimpleCalculatorTest {
     @Test
     void switchExpressionEvaluatesArithmeticOperators() {
         assertEquals(5.0, SimpleCalculator.calculateWithSwitchExpression(2, 3, '+'), 0.0);

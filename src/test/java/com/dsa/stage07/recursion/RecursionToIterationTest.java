@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class RecursionToIterationTest {
+public class RecursionToIterationTest {
     @Test
     void factorialIterativeMatchesRecursive() {
         for (int i = 0; i <= 12; i++) {

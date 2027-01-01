@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class NumberPatternsTest {
+public class NumberPatternsTest {
     @Test
     void numberTrianglePrintsIncreasingRows() {
         assertEquals("1", NumberPatterns.numberTriangle(1));

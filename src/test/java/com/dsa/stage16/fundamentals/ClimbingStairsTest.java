@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class ClimbingStairsTest {
+public class ClimbingStairsTest {
     @Test
     void countWaysHandlesBaseCases() {
         assertEquals(1, ClimbingStairs.countWays(0));

@@ -6,7 +6,7 @@ import java.math.BigInteger;
 import java.util.Random;
 import org.junit.jupiter.api.Test;
 
-class FastExponentiationTest {
+public class FastExponentiationTest {
 
     @Test
     void powerHandlesKnownValues() {

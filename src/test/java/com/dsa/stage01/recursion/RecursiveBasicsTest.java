@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class RecursiveBasicsTest {
+public class RecursiveBasicsTest {
     @Test
     void factorialUsesBaseCaseAndRecursiveStep() {
         assertEquals(1L, RecursiveBasics.factorial(0));

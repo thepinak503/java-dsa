@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class StarPatternsTest {
+public class StarPatternsTest {
     @Test
     void rightTriangleGrowsByOneStarPerRow() {
         assertEquals("*", StarPatterns.rightTriangle(1));

@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class RecursionCostingTest {
+public class RecursionCostingTest {
     @Test
     void fibonacciCallCountMatchesKnownValues() {
         assertEquals(1, RecursionCosting.fibonacciNaiveCallCount(0));

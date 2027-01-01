@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class ArrayRecursionTest {
+public class ArrayRecursionTest {
     @Test
     void sumHandlesEmptyAndSingleElement() {
         assertEquals(0, ArrayRecursion.sum(new int[]{}));

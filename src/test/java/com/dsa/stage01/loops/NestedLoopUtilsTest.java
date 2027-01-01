@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class NestedLoopUtilsTest {
+public class NestedLoopUtilsTest {
     @Test
     void multiplicationGridBuildsRowsAndColumns() {
         assertEquals("1", NestedLoopUtils.multiplicationGrid(1));

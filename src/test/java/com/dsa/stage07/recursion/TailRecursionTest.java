@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class TailRecursionTest {
+public class TailRecursionTest {
     @Test
     void tailRecursiveSumMatchesIterative() {
         for (int n = 0; n <= 20; n++) {

@@ -6,7 +6,7 @@ import java.util.Random;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class KadanesAlgorithmTest {
+public class KadanesAlgorithmTest {
 
     private final KadanesAlgorithm kadane = new KadanesAlgorithm();
 

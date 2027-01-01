@@ -7,7 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class GradeClassifierTest {
+public class GradeClassifierTest {
     @Test
     void classifyReturnsExpectedLetterForBoundaryScores() {
         assertEquals('A', GradeClassifier.classify(100));

@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class DecodeWaysTest {
+public class DecodeWaysTest {
     @Test
     void numDecodingsHandlesKnownValues() {
         assertEquals(2, DecodeWays.numDecodings("12"));

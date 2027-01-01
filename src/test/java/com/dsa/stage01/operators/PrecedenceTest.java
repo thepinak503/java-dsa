@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class PrecedenceTest {
+public class PrecedenceTest {
     @Test
     void multiplicationBindsBeforeAddition() {
         assertEquals(14, Precedence.arithmeticWithoutParentheses());

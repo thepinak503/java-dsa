@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
-class CircleTest {
+public class CircleTest {
     @Test
     void circleComputesAreaAndCircumference() {
         Circle circle = new Circle(2.0);

@@ -7,7 +7,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WordDictionaryTest {
+public class WordDictionaryTest {
     @Test
     void addAndSearch() {
         WordDictionary dict = new WordDictionary();

@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class FibonacciTabulationTest {
+public class FibonacciTabulationTest {
     @Test
     void fibHandlesKnownValues() {
         assertEquals(0, FibonacciTabulation.fib(0));

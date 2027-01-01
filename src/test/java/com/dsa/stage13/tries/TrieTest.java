@@ -7,7 +7,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class TrieTest {
+public class TrieTest {
     @Test
     void insertAndSearch() {
         Trie trie = new Trie();
