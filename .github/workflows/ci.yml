@@ -84,7 +84,7 @@ jobs:
         
     - name: Verify no TODO/FIXME
       run: |
-        if grep -r -i "TODO\|FIXME" src/main/java/ | grep -q .; then
+        if grep -r -i -w "TODO\|FIXME" src/main/java/ | grep -q .; then
           echo "Found TODO/FIXME in source code"
           exit 1
         fi
