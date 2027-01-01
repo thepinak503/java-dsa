@@ -75,7 +75,7 @@ jobs:
     - name: Verify single public class per file
       run: |
         for f in $(find src -name "*.java"); do
-          count=$(grep -c "^public.*class " "$f")
+          count=$(grep -c "^public.*class " "$f" || true)
           if [ "$count" -gt 1 ]; then
             echo "File $f has $count public classes"
             exit 1
