@@ -1,0 +1,144 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+        cache: maven
+        
+    - name: Cache Maven packages
+      uses: actions/cache@v4
+      with:
+        path: ~/.m2
+        key: ${{ runner.os }}-m2-${{ hashFiles('**/pom.xml') }}
+        restore-keys: ${{ runner.os }}-m2
+        
+    - name: Build with Maven
+      run: mvn -B compile --file pom.xml
+      
+    - name: Run tests
+      run: mvn test --file pom.xml
+      
+    - name: Generate test report
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: test-reports
+        path: target/surefire-reports/
+        retention-days: 7
+        
+    - name: Checkstyle
+      run: mvn checkstyle:check --file pom.xml || true
+      
+  quality-gates:
+    needs: build-and-test
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+        
+    - name: Verify no comments in Java files
+      run: |
+        find src -name "*.java" -exec grep -l "//" {} \; | head -20
+        if [ $(find src -name "*.java" -exec grep -l "//" {} \; | wc -l) -gt 0 ]; then
+          echo "Found Java files with // comments"
+          exit 1
+        fi
+        
+    - name: Verify no Javadoc
+      run: |
+        if grep -r "/\*\*" src/main/java/ | grep -v "^\s*$" | grep -v "^\s*//" | head -1; then
+          echo "Found Javadoc comments"
+          exit 1
+        fi
+        
+    - name: Verify single public class per file
+      run: |
+        for f in $(find src -name "*.java"); do
+          count=$(grep -c "^public class " "$f")
+          if [ "$count" -gt 1 ]; then
+            echo "File $f has $count public classes"
+            exit 1
+          fi
+        done
+        
+    - name: Verify no TODO/FIXME
+      run: |
+        if grep -r -i "TODO\|FIXME" src/main/java/; then
+          echo "Found TODO/FIXME in source code"
+          exit 1
+        fi
+
+  docs-check:
+    needs: build-and-test
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Verify README.md exists
+      run: test -f README.md
+      
+    - name: Verify docs directory
+      run: test -d docs
+      
+    - name: Check all topics have README
+      run: |
+        missing=0
+        for d in topics/stage*/; do
+          for t in "$d"*/; do
+            if [ ! -f "$t/README.md" ]; then
+              echo "Missing README: $t"
+              missing=$((missing + 1))
+            fi
+          done
+        done
+        if [ $missing -gt 0 ]; then
+          echo "Found $missing topics missing README"
+          exit 1
+        fi
+        
+  release:
+    needs: [build-and-test, quality-gates, docs-check]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+        
+    - name: Build release
+      run: mvn -B package -DskipTests --file pom.xml
+      
+    - name: Create Release
+      uses: softprops/action-gh-release@v1
+      if: startsWith(github.ref, 'refs/tags/')
+      with:
+        generate_release_notes: true
+        files: target/*.jar
