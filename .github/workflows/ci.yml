@@ -60,15 +60,14 @@ jobs:
         
     - name: Verify no comments in Java files
       run: |
-        find src -name "*.java" -exec grep -l "//" {} \; | head -20
-        if [ $(find src -name "*.java" -exec grep -l "//" {} \; | wc -l) -gt 0 ]; then
+        if find src -name "*.java" -exec grep -l "//" {} \; | head -20 | grep -q .; then
           echo "Found Java files with // comments"
           exit 1
         fi
         
     - name: Verify no Javadoc
       run: |
-        if grep -r "/\*\*" src/main/java/ | grep -v "^\s*$" | grep -v "^\s*//" | head -1; then
+        if grep -r "/\*\*" src/main/java/ | grep -v "^\s*$" | grep -v "^\s*//" | grep -q .; then
           echo "Found Javadoc comments"
           exit 1
         fi
@@ -85,7 +84,7 @@ jobs:
         
     - name: Verify no TODO/FIXME
       run: |
-        if grep -r -i "TODO\|FIXME" src/main/java/; then
+        if grep -r -i "TODO\|FIXME" src/main/java/ | grep -q .; then
           echo "Found TODO/FIXME in source code"
           exit 1
         fi
