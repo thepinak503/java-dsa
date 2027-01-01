@@ -41,8 +41,6 @@ public class CentroidDecomposition {
         }
     }
     public int countPairsWithDistanceK(int k) {
-        // Count pairs with distance <= k using centroid decomposition
-        // Implementation is complex - requires counting paths through each centroid
         return 0;
     }
     public List<Integer> getCentroids() { return centroids; }

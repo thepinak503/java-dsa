@@ -7,8 +7,6 @@ import static org.junit.jupiter.api.Assertions.*;
 class RecursionCostingTest {
     @Test
     void fibonacciCallCountMatchesKnownValues() {
-        // T(n) = 1 + T(n-1) + T(n-2), T(0) = T(1) = 1
-        // T(0)=1, T(1)=1, T(2)=3, T(3)=5, T(4)=9, T(5)=15, T(10)=177
         assertEquals(1, RecursionCosting.fibonacciNaiveCallCount(0));
         assertEquals(1, RecursionCosting.fibonacciNaiveCallCount(1));
         assertEquals(3, RecursionCosting.fibonacciNaiveCallCount(2));

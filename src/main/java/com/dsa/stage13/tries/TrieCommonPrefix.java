@@ -25,7 +25,6 @@ public class TrieCommonPrefix {
         if (words == null || words.length == 0) return "";
         if (words.length == 1) return words[0] != null ? words[0] : "";
         
-        // Reset state for each call
         root = new TrieNode();
         uniqueWords.clear();
         
